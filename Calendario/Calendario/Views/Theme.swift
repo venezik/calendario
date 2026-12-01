@@ -25,7 +25,8 @@ enum Theme {
     static let accentGradient = LinearGradient(colors: [accent, accentDeep], startPoint: .topLeading, endPoint: .bottomTrailing)
 }
 
-/// Full-screen app background: gradient sky with a few faint stars.
+/// Full-screen app background: gradient sky with calm, slowly glowing stars
+/// and the occasional shooting star.
 struct NightBackground: View {
     var stars = true
 
@@ -33,7 +34,7 @@ struct NightBackground: View {
         ZStack {
             Theme.sky
             if stars {
-                StarField(starCount: 60).opacity(0.45)
+                StarField(style: .ambient).opacity(0.65)
             }
         }
         .ignoresSafeArea()

@@ -102,7 +102,7 @@ struct AuthBackground: View {
     var body: some View {
         ZStack {
             Theme.sky
-            StarField(twinkle: true)
+            StarField(style: .hero)
                 .blendMode(.screen)
             DunesView()
         }
