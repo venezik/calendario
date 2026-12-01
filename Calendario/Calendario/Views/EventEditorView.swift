@@ -31,6 +31,7 @@ struct EventEditorView: View {
                                   prompt: Text("Location (a city shows the forecast)"))
                     }
                 }
+                .nightRow()
 
                 Section {
                     Toggle("All day", isOn: $viewModel.draft.isAllDay.animation())
@@ -39,6 +40,7 @@ struct EventEditorView: View {
                     DatePicker("Ends", selection: $viewModel.draft.end, in: viewModel.draft.start...,
                                displayedComponents: viewModel.draft.isAllDay ? .date : [.date, .hourAndMinute])
                 }
+                .nightRow()
 
                 Section("Status") {
                     Picker("Status", selection: $viewModel.draft.status) {
@@ -74,6 +76,7 @@ struct EventEditorView: View {
                         Text("Invite people to this calendar to assign events to them.")
                     }
                 }
+                .nightRow()
 
                 Section("Checklist") {
                     ForEach($viewModel.draft.checklist) { $item in
@@ -100,17 +103,20 @@ struct EventEditorView: View {
                             .onSubmit(viewModel.addChecklistItem)
                     }
                 }
+                .nightRow()
 
                 Section("Notes") {
                     TextField("Add notes", text: $viewModel.draft.notes, axis: .vertical)
                         .lineLimit(3...8)
                 }
+                .nightRow()
 
                 if let error = viewModel.errorMessage {
                     Section {
                         Label(error, systemImage: "exclamationmark.triangle.fill")
                             .foregroundStyle(CalendarColor.coral.color)
                     }
+                    .nightRow()
                 }
             }
             .nightListBackground()

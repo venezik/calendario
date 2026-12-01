@@ -54,15 +54,21 @@ struct ProfileView: View {
                 } footer: {
                     Text("Loaded from the Nager.Date public holiday API and saved on this device.")
                 }
+                .nightRow()
 
                 Section("Connection") {
-                    LabeledContent("Network") {
-                        Label(network.isConnected ? "Online · \(network.interface.rawValue)" : "Offline",
-                              systemImage: network.isConnected ? "wifi" : "wifi.slash")
-                            .foregroundStyle(network.isConnected ? CalendarColor.teal.color : CalendarColor.coral.color)
+                    HStack {
+                        Text("Network")
+                        Spacer()
+                        HStack(spacing: 6) {
+                            Image(systemName: network.isConnected ? "wifi" : "wifi.slash")
+                            Text(network.isConnected ? "Online · \(network.interface.rawValue)" : "Offline")
+                        }
+                        .foregroundStyle(network.isConnected ? CalendarColor.teal.color : CalendarColor.coral.color)
                     }
                     LabeledContent("Sync", value: session.mode == .firebase ? "Firebase" : "Demo (this device only)")
                 }
+                .nightRow()
 
                 Section {
                     LabeledContent("Calendars", value: "\(viewModel.cacheStats.calendars)")
@@ -77,11 +83,13 @@ struct ProfileView: View {
                 } footer: {
                     Text("A Core Data copy of your calendars so they open instantly and work offline. It refills the next time you're online.")
                 }
+                .nightRow()
 
                 Section {
                     Button("Sign out", role: .destructive) { confirmingSignOut = true }
                         .frame(maxWidth: .infinity)
                 }
+                .nightRow()
             }
             .nightListBackground()
             .navigationTitle("Profile")
@@ -143,6 +151,7 @@ struct CountryPickerView: View {
                         }
                     }
                 }
+                .nightRow()
             }
         }
         .nightListBackground()

@@ -64,6 +64,11 @@ extension View {
         scrollContentBackground(.hidden)
             .background(NightBackground(stars: false))
     }
+
+    /// Frosted row background for List/Form sections, matching `glassCard`.
+    func nightRow() -> some View {
+        listRowBackground(Theme.card)
+    }
 }
 
 struct PrimaryButtonStyle: ButtonStyle {

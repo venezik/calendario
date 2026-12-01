@@ -48,6 +48,7 @@ struct InviteView: View {
                 } footer: {
                     Text("They'll find the invite in their Inbox, even if they sign up later with this email.")
                 }
+                .nightRow()
 
                 if !viewModel.sentTo.isEmpty {
                     Section("Sent") {
@@ -57,6 +58,7 @@ struct InviteView: View {
                                 .symbolRenderingMode(.multicolor)
                         }
                     }
+                    .nightRow()
                 }
 
                 Section("Members · \(calendar.memberIds.count)") {
@@ -79,6 +81,7 @@ struct InviteView: View {
                         }
                     }
                 }
+                .nightRow()
             }
             .nightListBackground()
             .navigationTitle(calendar.name)

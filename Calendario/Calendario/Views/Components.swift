@@ -13,8 +13,9 @@ struct AvatarView: View {
     var name: String
     var size: CGFloat = 32
 
+    /// Two initials, or one in small avatars where overlapping would cut the second off.
     private var initials: String {
-        let letters = name.split(separator: " ").prefix(2).compactMap(\.first)
+        let letters = name.split(separator: " ").prefix(size < 28 ? 1 : 2).compactMap(\.first)
         return String(letters).uppercased()
     }
 
