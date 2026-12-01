@@ -9,10 +9,15 @@ import SwiftUI
 import FirebaseCore
 
 enum FirebaseSetup {
+    private static var attempted = false
+
     /// Configures Firebase once, if GoogleService-Info.plist is in the bundle.
     /// Without it the app runs on the in-memory demo backend instead of crashing.
     static func configureIfPossible() {
-        guard FirebaseApp.app() == nil else { return }
+        // A flag rather than `FirebaseApp.app() == nil`: asking for the app before
+        // configuring it makes Firebase log a "not yet been configured" warning.
+        guard !attempted else { return }
+        attempted = true
         guard Bundle.main.path(forResource: "GoogleService-Info", ofType: "plist") != nil else {
             print("GoogleService-Info.plist not found: running in demo mode.")
             return
