@@ -1,0 +1,868 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D40E71372E490C9A00068085 /* FirebaseAI in Frameworks */ = {isa = PBXBuildFile; productRef = D40E71362E490C9A00068085 /* FirebaseAI */; };
+		D40E71392E490C9A00068085 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = D40E71382E490C9A00068085 /* FirebaseAnalytics */; };
+		D40E713B2E490C9A00068085 /* FirebaseAnalyticsCore in Frameworks */ = {isa = PBXBuildFile; productRef = D40E713A2E490C9A00068085 /* FirebaseAnalyticsCore */; };
+		D40E713D2E490C9A00068085 /* FirebaseAnalyticsIdentitySupport in Frameworks */ = {isa = PBXBuildFile; productRef = D40E713C2E490C9A00068085 /* FirebaseAnalyticsIdentitySupport */; };
+		D40E713F2E490C9A00068085 /* FirebaseAppCheck in Frameworks */ = {isa = PBXBuildFile; productRef = D40E713E2E490C9A00068085 /* FirebaseAppCheck */; };
+		D40E71412E490D9000068085 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = D40E71402E490D9000068085 /* FirebaseAuth */; };
+		D40E71432E490D9000068085 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = D40E71422E490D9000068085 /* FirebaseCore */; };
+		D40E71452E490D9000068085 /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = D40E71442E490D9000068085 /* FirebaseDatabase */; };
+		D40E71472E490D9000068085 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = D40E71462E490D9000068085 /* FirebaseStorage */; };
+		D40E71572E49104F00068085 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D40E714F2E49104F00068085 /* Assets.xcassets */; };
+		D40E715B2E49104F00068085 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D40E714F2E49104F00068085 /* Assets.xcassets */; };
+		D40E715F2E49104F00068085 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D40E714F2E49104F00068085 /* Assets.xcassets */; };
+		D40E71732E4910DB00068085 /* CalendarioApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E716F2E4910DB00068085 /* CalendarioApp.swift */; };
+		D40E71742E4910DB00068085 /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71702E4910DB00068085 /* MainView.swift */; };
+		D40E71752E4910DB00068085 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = D40E71712E4910DB00068085 /* GoogleService-Info.plist */; };
+		D40E71762E4910DB00068085 /* CalendarioApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E716F2E4910DB00068085 /* CalendarioApp.swift */; };
+		D40E71772E4910DB00068085 /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71702E4910DB00068085 /* MainView.swift */; };
+		D40E71782E4910DB00068085 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = D40E71712E4910DB00068085 /* GoogleService-Info.plist */; };
+		D40E71792E4910DB00068085 /* CalendarioApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E716F2E4910DB00068085 /* CalendarioApp.swift */; };
+		D40E717A2E4910DB00068085 /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71702E4910DB00068085 /* MainView.swift */; };
+		D40E717B2E4910DB00068085 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = D40E71712E4910DB00068085 /* GoogleService-Info.plist */; };
+		D40E71802E49126800068085 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E717F2E49126800068085 /* ProfileView.swift */; };
+		D40E71812E49126800068085 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E717F2E49126800068085 /* ProfileView.swift */; };
+		D40E71822E49126800068085 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E717F2E49126800068085 /* ProfileView.swift */; };
+		D40E71842E49128000068085 /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71832E49128000068085 /* CalendarView.swift */; };
+		D40E71852E49128100068085 /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71832E49128000068085 /* CalendarView.swift */; };
+		D40E71862E49128100068085 /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71832E49128000068085 /* CalendarView.swift */; };
+		D40E71882E49129A00068085 /* NewCalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71872E49129A00068085 /* NewCalendarView.swift */; };
+		D40E71892E49129A00068085 /* NewCalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71872E49129A00068085 /* NewCalendarView.swift */; };
+		D40E718A2E49129A00068085 /* NewCalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71872E49129A00068085 /* NewCalendarView.swift */; };
+		D40E718C2E4912AD00068085 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E718B2E4912AD00068085 /* LoginView.swift */; };
+		D40E718D2E4912AD00068085 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E718B2E4912AD00068085 /* LoginView.swift */; };
+		D40E718E2E4912AD00068085 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E718B2E4912AD00068085 /* LoginView.swift */; };
+		D40E71902E4912B700068085 /* RegistrationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E718F2E4912B700068085 /* RegistrationView.swift */; };
+		D40E71912E4912B700068085 /* RegistrationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E718F2E4912B700068085 /* RegistrationView.swift */; };
+		D40E71922E4912B700068085 /* RegistrationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E718F2E4912B700068085 /* RegistrationView.swift */; };
+		D40E71942E49147700068085 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71932E49147700068085 /* User.swift */; };
+		D40E71952E49147700068085 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71932E49147700068085 /* User.swift */; };
+		D40E71962E49147700068085 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71932E49147700068085 /* User.swift */; };
+		D40E71982E49148600068085 /* Calendar.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71972E49148600068085 /* Calendar.swift */; };
+		D40E71992E49148600068085 /* Calendar.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71972E49148600068085 /* Calendar.swift */; };
+		D40E719A2E49148600068085 /* Calendar.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71972E49148600068085 /* Calendar.swift */; };
+		D40E719C2E49149000068085 /* Event.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E719B2E49149000068085 /* Event.swift */; };
+		D40E719D2E49149000068085 /* Event.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E719B2E49149000068085 /* Event.swift */; };
+		D40E719E2E49149000068085 /* Event.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E719B2E49149000068085 /* Event.swift */; };
+		D40E71A02E49149A00068085 /* Invitation.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E719F2E49149A00068085 /* Invitation.swift */; };
+		D40E71A12E49149A00068085 /* Invitation.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E719F2E49149A00068085 /* Invitation.swift */; };
+		D40E71A22E49149A00068085 /* Invitation.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E719F2E49149A00068085 /* Invitation.swift */; };
+		D40E71A42E49439500068085 /* MainViewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71A32E49439500068085 /* MainViewViewModel.swift */; };
+		D40E71A52E49439500068085 /* MainViewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71A32E49439500068085 /* MainViewViewModel.swift */; };
+		D40E71A62E49439500068085 /* MainViewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71A32E49439500068085 /* MainViewViewModel.swift */; };
+		D40E71A82E494A1A00068085 /* ProfileViewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71A72E494A1A00068085 /* ProfileViewViewModel.swift */; };
+		D40E71A92E494A1A00068085 /* ProfileViewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71A72E494A1A00068085 /* ProfileViewViewModel.swift */; };
+		D40E71AA2E494A1A00068085 /* ProfileViewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71A72E494A1A00068085 /* ProfileViewViewModel.swift */; };
+		D40E71AC2E494C2A00068085 /* CalendarViewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71AB2E494C2A00068085 /* CalendarViewViewModel.swift */; };
+		D40E71AD2E494C2A00068085 /* CalendarViewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71AB2E494C2A00068085 /* CalendarViewViewModel.swift */; };
+		D40E71AE2E494C2A00068085 /* CalendarViewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71AB2E494C2A00068085 /* CalendarViewViewModel.swift */; };
+		D40E71B02E494C4000068085 /* LoginViewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71AF2E494C4000068085 /* LoginViewViewModel.swift */; };
+		D40E71B12E494C4000068085 /* LoginViewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71AF2E494C4000068085 /* LoginViewViewModel.swift */; };
+		D40E71B22E494C4000068085 /* LoginViewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71AF2E494C4000068085 /* LoginViewViewModel.swift */; };
+		D40E71B42E494C6000068085 /* RegistrationViewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71B32E494C6000068085 /* RegistrationViewViewModel.swift */; };
+		D40E71B52E494C6000068085 /* RegistrationViewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71B32E494C6000068085 /* RegistrationViewViewModel.swift */; };
+		D40E71B62E494C6000068085 /* RegistrationViewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71B32E494C6000068085 /* RegistrationViewViewModel.swift */; };
+		D40E71B82E494E2B00068085 /* NewCalendarViewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71B72E494E2B00068085 /* NewCalendarViewViewModel.swift */; };
+		D40E71B92E494E2B00068085 /* NewCalendarViewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71B72E494E2B00068085 /* NewCalendarViewViewModel.swift */; };
+		D40E71BA2E494E2B00068085 /* NewCalendarViewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71B72E494E2B00068085 /* NewCalendarViewViewModel.swift */; };
+		D40E71C02E495F8700068085 /* LoginHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71BF2E495F8700068085 /* LoginHeaderView.swift */; };
+		D40E71C12E495F8700068085 /* LoginHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71BF2E495F8700068085 /* LoginHeaderView.swift */; };
+		D40E71C22E495F8700068085 /* LoginHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71BF2E495F8700068085 /* LoginHeaderView.swift */; };
+		D40E71C42E49618500068085 /* StarFieldView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71C32E49618500068085 /* StarFieldView.swift */; };
+		D40E71C52E49618500068085 /* StarFieldView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71C32E49618500068085 /* StarFieldView.swift */; };
+		D40E71C62E49618500068085 /* StarFieldView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71C32E49618500068085 /* StarFieldView.swift */; };
+		D4FEF6D22E4AC0B7005511A0 /* MoonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4FEF6D12E4AC0B7005511A0 /* MoonView.swift */; };
+		D4FEF6D32E4AC0B7005511A0 /* MoonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4FEF6D12E4AC0B7005511A0 /* MoonView.swift */; };
+		D4FEF6D42E4AC0B7005511A0 /* MoonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4FEF6D12E4AC0B7005511A0 /* MoonView.swift */; };
+		D4FEF6D62E4AC0D3005511A0 /* DuneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4FEF6D52E4AC0D3005511A0 /* DuneView.swift */; };
+		D4FEF6D72E4AC0D3005511A0 /* DuneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4FEF6D52E4AC0D3005511A0 /* DuneView.swift */; };
+		D4FEF6D82E4AC0D3005511A0 /* DuneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4FEF6D52E4AC0D3005511A0 /* DuneView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D40E71172E49079500068085 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D40E71012E49079400068085 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D40E71082E49079400068085;
+			remoteInfo = Calendario;
+		};
+		D40E71212E49079500068085 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D40E71012E49079400068085 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D40E71082E49079400068085;
+			remoteInfo = Calendario;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		D40E71092E49079400068085 /* Calendario.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Calendario.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D40E71162E49079500068085 /* CalendarioTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CalendarioTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D40E71202E49079500068085 /* CalendarioUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CalendarioUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D40E714F2E49104F00068085 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D40E716F2E4910DB00068085 /* CalendarioApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarioApp.swift; sourceTree = "<group>"; };
+		D40E71702E4910DB00068085 /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		D40E71712E4910DB00068085 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		D40E717F2E49126800068085 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		D40E71832E49128000068085 /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
+		D40E71872E49129A00068085 /* NewCalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewCalendarView.swift; sourceTree = "<group>"; };
+		D40E718B2E4912AD00068085 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		D40E718F2E4912B700068085 /* RegistrationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegistrationView.swift; sourceTree = "<group>"; };
+		D40E71932E49147700068085 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		D40E71972E49148600068085 /* Calendar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Calendar.swift; sourceTree = "<group>"; };
+		D40E719B2E49149000068085 /* Event.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Event.swift; sourceTree = "<group>"; };
+		D40E719F2E49149A00068085 /* Invitation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Invitation.swift; sourceTree = "<group>"; };
+		D40E71A32E49439500068085 /* MainViewViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainViewViewModel.swift; sourceTree = "<group>"; };
+		D40E71A72E494A1A00068085 /* ProfileViewViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewViewModel.swift; sourceTree = "<group>"; };
+		D40E71AB2E494C2A00068085 /* CalendarViewViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarViewViewModel.swift; sourceTree = "<group>"; };
+		D40E71AF2E494C4000068085 /* LoginViewViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewViewModel.swift; sourceTree = "<group>"; };
+		D40E71B32E494C6000068085 /* RegistrationViewViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegistrationViewViewModel.swift; sourceTree = "<group>"; };
+		D40E71B72E494E2B00068085 /* NewCalendarViewViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewCalendarViewViewModel.swift; sourceTree = "<group>"; };
+		D40E71BF2E495F8700068085 /* LoginHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginHeaderView.swift; sourceTree = "<group>"; };
+		D40E71C32E49618500068085 /* StarFieldView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarFieldView.swift; sourceTree = "<group>"; };
+		D4FEF6D12E4AC0B7005511A0 /* MoonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoonView.swift; sourceTree = "<group>"; };
+		D4FEF6D52E4AC0D3005511A0 /* DuneView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DuneView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		D40E71192E49079500068085 /* CalendarioTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = CalendarioTests;
+			sourceTree = "<group>";
+		};
+		D40E71232E49079500068085 /* CalendarioUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = CalendarioUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D40E71062E49079400068085 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D40E713D2E490C9A00068085 /* FirebaseAnalyticsIdentitySupport in Frameworks */,
+				D40E71412E490D9000068085 /* FirebaseAuth in Frameworks */,
+				D40E71472E490D9000068085 /* FirebaseStorage in Frameworks */,
+				D40E71392E490C9A00068085 /* FirebaseAnalytics in Frameworks */,
+				D40E713B2E490C9A00068085 /* FirebaseAnalyticsCore in Frameworks */,
+				D40E71432E490D9000068085 /* FirebaseCore in Frameworks */,
+				D40E713F2E490C9A00068085 /* FirebaseAppCheck in Frameworks */,
+				D40E71452E490D9000068085 /* FirebaseDatabase in Frameworks */,
+				D40E71372E490C9A00068085 /* FirebaseAI in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D40E71132E49079500068085 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D40E711D2E49079500068085 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D40E71002E49079400068085 = {
+			isa = PBXGroup;
+			children = (
+				D40E71722E4910DB00068085 /* Calendario */,
+				D40E71192E49079500068085 /* CalendarioTests */,
+				D40E71232E49079500068085 /* CalendarioUITests */,
+				D40E710A2E49079400068085 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D40E710A2E49079400068085 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D40E71092E49079400068085 /* Calendario.app */,
+				D40E71162E49079500068085 /* CalendarioTests.xctest */,
+				D40E71202E49079500068085 /* CalendarioUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D40E716E2E4910BB00068085 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				D40E71702E4910DB00068085 /* MainView.swift */,
+				D40E717F2E49126800068085 /* ProfileView.swift */,
+				D40E71832E49128000068085 /* CalendarView.swift */,
+				D40E71872E49129A00068085 /* NewCalendarView.swift */,
+				D40E718B2E4912AD00068085 /* LoginView.swift */,
+				D40E718F2E4912B700068085 /* RegistrationView.swift */,
+				D40E71BF2E495F8700068085 /* LoginHeaderView.swift */,
+				D40E71C32E49618500068085 /* StarFieldView.swift */,
+				D4FEF6D12E4AC0B7005511A0 /* MoonView.swift */,
+				D4FEF6D52E4AC0D3005511A0 /* DuneView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		D40E71722E4910DB00068085 /* Calendario */ = {
+			isa = PBXGroup;
+			children = (
+				D40E717E2E49111800068085 /* Other */,
+				D40E717D2E49110500068085 /* Models */,
+				D40E717C2E4910F900068085 /* ViewModels */,
+				D40E716E2E4910BB00068085 /* Views */,
+			);
+			path = Calendario;
+			sourceTree = "<group>";
+		};
+		D40E717C2E4910F900068085 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				D40E71A32E49439500068085 /* MainViewViewModel.swift */,
+				D40E71A72E494A1A00068085 /* ProfileViewViewModel.swift */,
+				D40E71AB2E494C2A00068085 /* CalendarViewViewModel.swift */,
+				D40E71AF2E494C4000068085 /* LoginViewViewModel.swift */,
+				D40E71B32E494C6000068085 /* RegistrationViewViewModel.swift */,
+				D40E71B72E494E2B00068085 /* NewCalendarViewViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		D40E717D2E49110500068085 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				D40E71932E49147700068085 /* User.swift */,
+				D40E71972E49148600068085 /* Calendar.swift */,
+				D40E719B2E49149000068085 /* Event.swift */,
+				D40E719F2E49149A00068085 /* Invitation.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		D40E717E2E49111800068085 /* Other */ = {
+			isa = PBXGroup;
+			children = (
+				D40E71712E4910DB00068085 /* GoogleService-Info.plist */,
+				D40E716F2E4910DB00068085 /* CalendarioApp.swift */,
+				D40E714F2E49104F00068085 /* Assets.xcassets */,
+			);
+			path = Other;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D40E71082E49079400068085 /* Calendario */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D40E712A2E49079500068085 /* Build configuration list for PBXNativeTarget "Calendario" */;
+			buildPhases = (
+				D40E71052E49079400068085 /* Sources */,
+				D40E71062E49079400068085 /* Frameworks */,
+				D40E71072E49079400068085 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Calendario;
+			packageProductDependencies = (
+				D40E71362E490C9A00068085 /* FirebaseAI */,
+				D40E71382E490C9A00068085 /* FirebaseAnalytics */,
+				D40E713A2E490C9A00068085 /* FirebaseAnalyticsCore */,
+				D40E713C2E490C9A00068085 /* FirebaseAnalyticsIdentitySupport */,
+				D40E713E2E490C9A00068085 /* FirebaseAppCheck */,
+				D40E71402E490D9000068085 /* FirebaseAuth */,
+				D40E71422E490D9000068085 /* FirebaseCore */,
+				D40E71442E490D9000068085 /* FirebaseDatabase */,
+				D40E71462E490D9000068085 /* FirebaseStorage */,
+			);
+			productName = Calendario;
+			productReference = D40E71092E49079400068085 /* Calendario.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D40E71152E49079500068085 /* CalendarioTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D40E712D2E49079500068085 /* Build configuration list for PBXNativeTarget "CalendarioTests" */;
+			buildPhases = (
+				D40E71122E49079500068085 /* Sources */,
+				D40E71132E49079500068085 /* Frameworks */,
+				D40E71142E49079500068085 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D40E71182E49079500068085 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D40E71192E49079500068085 /* CalendarioTests */,
+			);
+			name = CalendarioTests;
+			packageProductDependencies = (
+			);
+			productName = CalendarioTests;
+			productReference = D40E71162E49079500068085 /* CalendarioTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D40E711F2E49079500068085 /* CalendarioUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D40E71302E49079500068085 /* Build configuration list for PBXNativeTarget "CalendarioUITests" */;
+			buildPhases = (
+				D40E711C2E49079500068085 /* Sources */,
+				D40E711D2E49079500068085 /* Frameworks */,
+				D40E711E2E49079500068085 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D40E71222E49079500068085 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D40E71232E49079500068085 /* CalendarioUITests */,
+			);
+			name = CalendarioUITests;
+			packageProductDependencies = (
+			);
+			productName = CalendarioUITests;
+			productReference = D40E71202E49079500068085 /* CalendarioUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D40E71012E49079400068085 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					D40E71082E49079400068085 = {
+						CreatedOnToolsVersion = 16.4;
+						LastSwiftMigration = 1640;
+					};
+					D40E71152E49079500068085 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = D40E71082E49079400068085;
+					};
+					D40E711F2E49079500068085 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = D40E71082E49079400068085;
+					};
+				};
+			};
+			buildConfigurationList = D40E71042E49079400068085 /* Build configuration list for PBXProject "Calendario" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D40E71002E49079400068085;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				D40E71352E490C9A00068085 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D40E710A2E49079400068085 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D40E71082E49079400068085 /* Calendario */,
+				D40E71152E49079500068085 /* CalendarioTests */,
+				D40E711F2E49079500068085 /* CalendarioUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D40E71072E49079400068085 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D40E71572E49104F00068085 /* Assets.xcassets in Resources */,
+				D40E71782E4910DB00068085 /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D40E71142E49079500068085 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D40E715B2E49104F00068085 /* Assets.xcassets in Resources */,
+				D40E717B2E4910DB00068085 /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D40E711E2E49079500068085 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D40E715F2E49104F00068085 /* Assets.xcassets in Resources */,
+				D40E71752E4910DB00068085 /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D40E71052E49079400068085 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D40E718E2E4912AD00068085 /* LoginView.swift in Sources */,
+				D40E71C02E495F8700068085 /* LoginHeaderView.swift in Sources */,
+				D4FEF6D72E4AC0D3005511A0 /* DuneView.swift in Sources */,
+				D40E71C42E49618500068085 /* StarFieldView.swift in Sources */,
+				D40E71992E49148600068085 /* Calendar.swift in Sources */,
+				D40E71B82E494E2B00068085 /* NewCalendarViewViewModel.swift in Sources */,
+				D40E71762E4910DB00068085 /* CalendarioApp.swift in Sources */,
+				D40E71882E49129A00068085 /* NewCalendarView.swift in Sources */,
+				D40E719D2E49149000068085 /* Event.swift in Sources */,
+				D40E71902E4912B700068085 /* RegistrationView.swift in Sources */,
+				D40E71AD2E494C2A00068085 /* CalendarViewViewModel.swift in Sources */,
+				D40E71942E49147700068085 /* User.swift in Sources */,
+				D40E71B12E494C4000068085 /* LoginViewViewModel.swift in Sources */,
+				D40E71812E49126800068085 /* ProfileView.swift in Sources */,
+				D4FEF6D22E4AC0B7005511A0 /* MoonView.swift in Sources */,
+				D40E71A02E49149A00068085 /* Invitation.swift in Sources */,
+				D40E71852E49128100068085 /* CalendarView.swift in Sources */,
+				D40E71A82E494A1A00068085 /* ProfileViewViewModel.swift in Sources */,
+				D40E71B62E494C6000068085 /* RegistrationViewViewModel.swift in Sources */,
+				D40E71772E4910DB00068085 /* MainView.swift in Sources */,
+				D40E71A62E49439500068085 /* MainViewViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D40E71122E49079500068085 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D40E71862E49128100068085 /* CalendarView.swift in Sources */,
+				D40E71B42E494C6000068085 /* RegistrationViewViewModel.swift in Sources */,
+				D40E719E2E49149000068085 /* Event.swift in Sources */,
+				D40E718C2E4912AD00068085 /* LoginView.swift in Sources */,
+				D40E71C12E495F8700068085 /* LoginHeaderView.swift in Sources */,
+				D40E718A2E49129A00068085 /* NewCalendarView.swift in Sources */,
+				D40E71B22E494C4000068085 /* LoginViewViewModel.swift in Sources */,
+				D4FEF6D62E4AC0D3005511A0 /* DuneView.swift in Sources */,
+				D40E71822E49126800068085 /* ProfileView.swift in Sources */,
+				D40E71A52E49439500068085 /* MainViewViewModel.swift in Sources */,
+				D40E71AA2E494A1A00068085 /* ProfileViewViewModel.swift in Sources */,
+				D40E71952E49147700068085 /* User.swift in Sources */,
+				D40E71AE2E494C2A00068085 /* CalendarViewViewModel.swift in Sources */,
+				D40E71792E4910DB00068085 /* CalendarioApp.swift in Sources */,
+				D40E71A22E49149A00068085 /* Invitation.swift in Sources */,
+				D40E71B92E494E2B00068085 /* NewCalendarViewViewModel.swift in Sources */,
+				D40E717A2E4910DB00068085 /* MainView.swift in Sources */,
+				D40E71912E4912B700068085 /* RegistrationView.swift in Sources */,
+				D4FEF6D42E4AC0B7005511A0 /* MoonView.swift in Sources */,
+				D40E71982E49148600068085 /* Calendar.swift in Sources */,
+				D40E71C62E49618500068085 /* StarFieldView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D40E711C2E49079500068085 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D40E719A2E49148600068085 /* Calendar.swift in Sources */,
+				D40E71C22E495F8700068085 /* LoginHeaderView.swift in Sources */,
+				D40E71BA2E494E2B00068085 /* NewCalendarViewViewModel.swift in Sources */,
+				D40E71B52E494C6000068085 /* RegistrationViewViewModel.swift in Sources */,
+				D40E71A12E49149A00068085 /* Invitation.swift in Sources */,
+				D40E71732E4910DB00068085 /* CalendarioApp.swift in Sources */,
+				D40E71892E49129A00068085 /* NewCalendarView.swift in Sources */,
+				D40E719C2E49149000068085 /* Event.swift in Sources */,
+				D40E71922E4912B700068085 /* RegistrationView.swift in Sources */,
+				D4FEF6D82E4AC0D3005511A0 /* DuneView.swift in Sources */,
+				D40E71A42E49439500068085 /* MainViewViewModel.swift in Sources */,
+				D40E71AC2E494C2A00068085 /* CalendarViewViewModel.swift in Sources */,
+				D4FEF6D32E4AC0B7005511A0 /* MoonView.swift in Sources */,
+				D40E71842E49128000068085 /* CalendarView.swift in Sources */,
+				D40E71C52E49618500068085 /* StarFieldView.swift in Sources */,
+				D40E71B02E494C4000068085 /* LoginViewViewModel.swift in Sources */,
+				D40E71A92E494A1A00068085 /* ProfileViewViewModel.swift in Sources */,
+				D40E71802E49126800068085 /* ProfileView.swift in Sources */,
+				D40E71742E4910DB00068085 /* MainView.swift in Sources */,
+				D40E718D2E4912AD00068085 /* LoginView.swift in Sources */,
+				D40E71962E49147700068085 /* User.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D40E71182E49079500068085 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D40E71082E49079400068085 /* Calendario */;
+			targetProxy = D40E71172E49079500068085 /* PBXContainerItemProxy */;
+		};
+		D40E71222E49079500068085 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D40E71082E49079400068085 /* Calendario */;
+			targetProxy = D40E71212E49079500068085 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		D40E71282E49079500068085 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D40E71292E49079500068085 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D40E712B2E49079500068085 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Calendario;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yaroslav-petrunin.Calendario";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D40E712C2E49079500068085 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Calendario;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yaroslav-petrunin.Calendario";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D40E712E2E49079500068085 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yaroslav-petrunin.CalendarioTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Calendario.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Calendario";
+			};
+			name = Debug;
+		};
+		D40E712F2E49079500068085 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yaroslav-petrunin.CalendarioTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Calendario.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Calendario";
+			};
+			name = Release;
+		};
+		D40E71312E49079500068085 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yaroslav-petrunin.CalendarioUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Calendario;
+			};
+			name = Debug;
+		};
+		D40E71322E49079500068085 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.yaroslav-petrunin.CalendarioUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Calendario;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D40E71042E49079400068085 /* Build configuration list for PBXProject "Calendario" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D40E71282E49079500068085 /* Debug */,
+				D40E71292E49079500068085 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D40E712A2E49079500068085 /* Build configuration list for PBXNativeTarget "Calendario" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D40E712B2E49079500068085 /* Debug */,
+				D40E712C2E49079500068085 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D40E712D2E49079500068085 /* Build configuration list for PBXNativeTarget "CalendarioTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D40E712E2E49079500068085 /* Debug */,
+				D40E712F2E49079500068085 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D40E71302E49079500068085 /* Build configuration list for PBXNativeTarget "CalendarioUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D40E71312E49079500068085 /* Debug */,
+				D40E71322E49079500068085 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		D40E71352E490C9A00068085 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		D40E71362E490C9A00068085 /* FirebaseAI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D40E71352E490C9A00068085 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAI;
+		};
+		D40E71382E490C9A00068085 /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D40E71352E490C9A00068085 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		D40E713A2E490C9A00068085 /* FirebaseAnalyticsCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D40E71352E490C9A00068085 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsCore;
+		};
+		D40E713C2E490C9A00068085 /* FirebaseAnalyticsIdentitySupport */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D40E71352E490C9A00068085 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsIdentitySupport;
+		};
+		D40E713E2E490C9A00068085 /* FirebaseAppCheck */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D40E71352E490C9A00068085 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAppCheck;
+		};
+		D40E71402E490D9000068085 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D40E71352E490C9A00068085 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		D40E71422E490D9000068085 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D40E71352E490C9A00068085 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		D40E71442E490D9000068085 /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D40E71352E490C9A00068085 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+		D40E71462E490D9000068085 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D40E71352E490C9A00068085 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = D40E71012E49079400068085 /* Project object */;
+}
