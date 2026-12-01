@@ -7,84 +7,14 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		D40E71372E490C9A00068085 /* FirebaseAI in Frameworks */ = {isa = PBXBuildFile; productRef = D40E71362E490C9A00068085 /* FirebaseAI */; };
 		D40E71392E490C9A00068085 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = D40E71382E490C9A00068085 /* FirebaseAnalytics */; };
 		D40E713B2E490C9A00068085 /* FirebaseAnalyticsCore in Frameworks */ = {isa = PBXBuildFile; productRef = D40E713A2E490C9A00068085 /* FirebaseAnalyticsCore */; };
 		D40E713D2E490C9A00068085 /* FirebaseAnalyticsIdentitySupport in Frameworks */ = {isa = PBXBuildFile; productRef = D40E713C2E490C9A00068085 /* FirebaseAnalyticsIdentitySupport */; };
 		D40E713F2E490C9A00068085 /* FirebaseAppCheck in Frameworks */ = {isa = PBXBuildFile; productRef = D40E713E2E490C9A00068085 /* FirebaseAppCheck */; };
 		D40E71412E490D9000068085 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = D40E71402E490D9000068085 /* FirebaseAuth */; };
 		D40E71432E490D9000068085 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = D40E71422E490D9000068085 /* FirebaseCore */; };
-		D40E71452E490D9000068085 /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = D40E71442E490D9000068085 /* FirebaseDatabase */; };
+		D40E71452E490D9000068085 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = D40E71442E490D9000068085 /* FirebaseFirestore */; };
 		D40E71472E490D9000068085 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = D40E71462E490D9000068085 /* FirebaseStorage */; };
-		D40E71572E49104F00068085 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D40E714F2E49104F00068085 /* Assets.xcassets */; };
-		D40E715B2E49104F00068085 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D40E714F2E49104F00068085 /* Assets.xcassets */; };
-		D40E715F2E49104F00068085 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D40E714F2E49104F00068085 /* Assets.xcassets */; };
-		D40E71732E4910DB00068085 /* CalendarioApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E716F2E4910DB00068085 /* CalendarioApp.swift */; };
-		D40E71742E4910DB00068085 /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71702E4910DB00068085 /* MainView.swift */; };
-		D40E71752E4910DB00068085 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = D40E71712E4910DB00068085 /* GoogleService-Info.plist */; };
-		D40E71762E4910DB00068085 /* CalendarioApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E716F2E4910DB00068085 /* CalendarioApp.swift */; };
-		D40E71772E4910DB00068085 /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71702E4910DB00068085 /* MainView.swift */; };
-		D40E71782E4910DB00068085 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = D40E71712E4910DB00068085 /* GoogleService-Info.plist */; };
-		D40E71792E4910DB00068085 /* CalendarioApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E716F2E4910DB00068085 /* CalendarioApp.swift */; };
-		D40E717A2E4910DB00068085 /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71702E4910DB00068085 /* MainView.swift */; };
-		D40E717B2E4910DB00068085 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = D40E71712E4910DB00068085 /* GoogleService-Info.plist */; };
-		D40E71802E49126800068085 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E717F2E49126800068085 /* ProfileView.swift */; };
-		D40E71812E49126800068085 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E717F2E49126800068085 /* ProfileView.swift */; };
-		D40E71822E49126800068085 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E717F2E49126800068085 /* ProfileView.swift */; };
-		D40E71842E49128000068085 /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71832E49128000068085 /* CalendarView.swift */; };
-		D40E71852E49128100068085 /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71832E49128000068085 /* CalendarView.swift */; };
-		D40E71862E49128100068085 /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71832E49128000068085 /* CalendarView.swift */; };
-		D40E71882E49129A00068085 /* NewCalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71872E49129A00068085 /* NewCalendarView.swift */; };
-		D40E71892E49129A00068085 /* NewCalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71872E49129A00068085 /* NewCalendarView.swift */; };
-		D40E718A2E49129A00068085 /* NewCalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71872E49129A00068085 /* NewCalendarView.swift */; };
-		D40E718C2E4912AD00068085 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E718B2E4912AD00068085 /* LoginView.swift */; };
-		D40E718D2E4912AD00068085 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E718B2E4912AD00068085 /* LoginView.swift */; };
-		D40E718E2E4912AD00068085 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E718B2E4912AD00068085 /* LoginView.swift */; };
-		D40E71902E4912B700068085 /* RegistrationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E718F2E4912B700068085 /* RegistrationView.swift */; };
-		D40E71912E4912B700068085 /* RegistrationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E718F2E4912B700068085 /* RegistrationView.swift */; };
-		D40E71922E4912B700068085 /* RegistrationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E718F2E4912B700068085 /* RegistrationView.swift */; };
-		D40E71942E49147700068085 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71932E49147700068085 /* User.swift */; };
-		D40E71952E49147700068085 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71932E49147700068085 /* User.swift */; };
-		D40E71962E49147700068085 /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71932E49147700068085 /* User.swift */; };
-		D40E71982E49148600068085 /* Calendar.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71972E49148600068085 /* Calendar.swift */; };
-		D40E71992E49148600068085 /* Calendar.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71972E49148600068085 /* Calendar.swift */; };
-		D40E719A2E49148600068085 /* Calendar.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71972E49148600068085 /* Calendar.swift */; };
-		D40E719C2E49149000068085 /* Event.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E719B2E49149000068085 /* Event.swift */; };
-		D40E719D2E49149000068085 /* Event.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E719B2E49149000068085 /* Event.swift */; };
-		D40E719E2E49149000068085 /* Event.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E719B2E49149000068085 /* Event.swift */; };
-		D40E71A02E49149A00068085 /* Invitation.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E719F2E49149A00068085 /* Invitation.swift */; };
-		D40E71A12E49149A00068085 /* Invitation.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E719F2E49149A00068085 /* Invitation.swift */; };
-		D40E71A22E49149A00068085 /* Invitation.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E719F2E49149A00068085 /* Invitation.swift */; };
-		D40E71A42E49439500068085 /* MainViewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71A32E49439500068085 /* MainViewViewModel.swift */; };
-		D40E71A52E49439500068085 /* MainViewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71A32E49439500068085 /* MainViewViewModel.swift */; };
-		D40E71A62E49439500068085 /* MainViewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71A32E49439500068085 /* MainViewViewModel.swift */; };
-		D40E71A82E494A1A00068085 /* ProfileViewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71A72E494A1A00068085 /* ProfileViewViewModel.swift */; };
-		D40E71A92E494A1A00068085 /* ProfileViewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71A72E494A1A00068085 /* ProfileViewViewModel.swift */; };
-		D40E71AA2E494A1A00068085 /* ProfileViewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71A72E494A1A00068085 /* ProfileViewViewModel.swift */; };
-		D40E71AC2E494C2A00068085 /* CalendarViewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71AB2E494C2A00068085 /* CalendarViewViewModel.swift */; };
-		D40E71AD2E494C2A00068085 /* CalendarViewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71AB2E494C2A00068085 /* CalendarViewViewModel.swift */; };
-		D40E71AE2E494C2A00068085 /* CalendarViewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71AB2E494C2A00068085 /* CalendarViewViewModel.swift */; };
-		D40E71B02E494C4000068085 /* LoginViewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71AF2E494C4000068085 /* LoginViewViewModel.swift */; };
-		D40E71B12E494C4000068085 /* LoginViewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71AF2E494C4000068085 /* LoginViewViewModel.swift */; };
-		D40E71B22E494C4000068085 /* LoginViewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71AF2E494C4000068085 /* LoginViewViewModel.swift */; };
-		D40E71B42E494C6000068085 /* RegistrationViewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71B32E494C6000068085 /* RegistrationViewViewModel.swift */; };
-		D40E71B52E494C6000068085 /* RegistrationViewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71B32E494C6000068085 /* RegistrationViewViewModel.swift */; };
-		D40E71B62E494C6000068085 /* RegistrationViewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71B32E494C6000068085 /* RegistrationViewViewModel.swift */; };
-		D40E71B82E494E2B00068085 /* NewCalendarViewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71B72E494E2B00068085 /* NewCalendarViewViewModel.swift */; };
-		D40E71B92E494E2B00068085 /* NewCalendarViewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71B72E494E2B00068085 /* NewCalendarViewViewModel.swift */; };
-		D40E71BA2E494E2B00068085 /* NewCalendarViewViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71B72E494E2B00068085 /* NewCalendarViewViewModel.swift */; };
-		D40E71C02E495F8700068085 /* LoginHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71BF2E495F8700068085 /* LoginHeaderView.swift */; };
-		D40E71C12E495F8700068085 /* LoginHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71BF2E495F8700068085 /* LoginHeaderView.swift */; };
-		D40E71C22E495F8700068085 /* LoginHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71BF2E495F8700068085 /* LoginHeaderView.swift */; };
-		D40E71C42E49618500068085 /* StarFieldView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71C32E49618500068085 /* StarFieldView.swift */; };
-		D40E71C52E49618500068085 /* StarFieldView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71C32E49618500068085 /* StarFieldView.swift */; };
-		D40E71C62E49618500068085 /* StarFieldView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D40E71C32E49618500068085 /* StarFieldView.swift */; };
-		D4FEF6D22E4AC0B7005511A0 /* MoonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4FEF6D12E4AC0B7005511A0 /* MoonView.swift */; };
-		D4FEF6D32E4AC0B7005511A0 /* MoonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4FEF6D12E4AC0B7005511A0 /* MoonView.swift */; };
-		D4FEF6D42E4AC0B7005511A0 /* MoonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4FEF6D12E4AC0B7005511A0 /* MoonView.swift */; };
-		D4FEF6D62E4AC0D3005511A0 /* DuneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4FEF6D52E4AC0D3005511A0 /* DuneView.swift */; };
-		D4FEF6D72E4AC0D3005511A0 /* DuneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4FEF6D52E4AC0D3005511A0 /* DuneView.swift */; };
-		D4FEF6D82E4AC0D3005511A0 /* DuneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4FEF6D52E4AC0D3005511A0 /* DuneView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -108,29 +38,6 @@
 		D40E71092E49079400068085 /* Calendario.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Calendario.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D40E71162E49079500068085 /* CalendarioTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CalendarioTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		D40E71202E49079500068085 /* CalendarioUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CalendarioUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		D40E714F2E49104F00068085 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		D40E716F2E4910DB00068085 /* CalendarioApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarioApp.swift; sourceTree = "<group>"; };
-		D40E71702E4910DB00068085 /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
-		D40E71712E4910DB00068085 /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
-		D40E717F2E49126800068085 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
-		D40E71832E49128000068085 /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
-		D40E71872E49129A00068085 /* NewCalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewCalendarView.swift; sourceTree = "<group>"; };
-		D40E718B2E4912AD00068085 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
-		D40E718F2E4912B700068085 /* RegistrationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegistrationView.swift; sourceTree = "<group>"; };
-		D40E71932E49147700068085 /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
-		D40E71972E49148600068085 /* Calendar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Calendar.swift; sourceTree = "<group>"; };
-		D40E719B2E49149000068085 /* Event.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Event.swift; sourceTree = "<group>"; };
-		D40E719F2E49149A00068085 /* Invitation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Invitation.swift; sourceTree = "<group>"; };
-		D40E71A32E49439500068085 /* MainViewViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainViewViewModel.swift; sourceTree = "<group>"; };
-		D40E71A72E494A1A00068085 /* ProfileViewViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewViewModel.swift; sourceTree = "<group>"; };
-		D40E71AB2E494C2A00068085 /* CalendarViewViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarViewViewModel.swift; sourceTree = "<group>"; };
-		D40E71AF2E494C4000068085 /* LoginViewViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewViewModel.swift; sourceTree = "<group>"; };
-		D40E71B32E494C6000068085 /* RegistrationViewViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegistrationViewViewModel.swift; sourceTree = "<group>"; };
-		D40E71B72E494E2B00068085 /* NewCalendarViewViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewCalendarViewViewModel.swift; sourceTree = "<group>"; };
-		D40E71BF2E495F8700068085 /* LoginHeaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginHeaderView.swift; sourceTree = "<group>"; };
-		D40E71C32E49618500068085 /* StarFieldView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarFieldView.swift; sourceTree = "<group>"; };
-		D4FEF6D12E4AC0B7005511A0 /* MoonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoonView.swift; sourceTree = "<group>"; };
-		D4FEF6D52E4AC0D3005511A0 /* DuneView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DuneView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -142,6 +49,11 @@
 		D40E71232E49079500068085 /* CalendarioUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = CalendarioUITests;
+			sourceTree = "<group>";
+		};
+		D40E71722E4910DB00068085 /* Calendario */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Calendario;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -158,8 +70,7 @@
 				D40E713B2E490C9A00068085 /* FirebaseAnalyticsCore in Frameworks */,
 				D40E71432E490D9000068085 /* FirebaseCore in Frameworks */,
 				D40E713F2E490C9A00068085 /* FirebaseAppCheck in Frameworks */,
-				D40E71452E490D9000068085 /* FirebaseDatabase in Frameworks */,
-				D40E71372E490C9A00068085 /* FirebaseAI in Frameworks */,
+				D40E71452E490D9000068085 /* FirebaseFirestore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -200,68 +111,6 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
-		D40E716E2E4910BB00068085 /* Views */ = {
-			isa = PBXGroup;
-			children = (
-				D40E71702E4910DB00068085 /* MainView.swift */,
-				D40E717F2E49126800068085 /* ProfileView.swift */,
-				D40E71832E49128000068085 /* CalendarView.swift */,
-				D40E71872E49129A00068085 /* NewCalendarView.swift */,
-				D40E718B2E4912AD00068085 /* LoginView.swift */,
-				D40E718F2E4912B700068085 /* RegistrationView.swift */,
-				D40E71BF2E495F8700068085 /* LoginHeaderView.swift */,
-				D40E71C32E49618500068085 /* StarFieldView.swift */,
-				D4FEF6D12E4AC0B7005511A0 /* MoonView.swift */,
-				D4FEF6D52E4AC0D3005511A0 /* DuneView.swift */,
-			);
-			path = Views;
-			sourceTree = "<group>";
-		};
-		D40E71722E4910DB00068085 /* Calendario */ = {
-			isa = PBXGroup;
-			children = (
-				D40E717E2E49111800068085 /* Other */,
-				D40E717D2E49110500068085 /* Models */,
-				D40E717C2E4910F900068085 /* ViewModels */,
-				D40E716E2E4910BB00068085 /* Views */,
-			);
-			path = Calendario;
-			sourceTree = "<group>";
-		};
-		D40E717C2E4910F900068085 /* ViewModels */ = {
-			isa = PBXGroup;
-			children = (
-				D40E71A32E49439500068085 /* MainViewViewModel.swift */,
-				D40E71A72E494A1A00068085 /* ProfileViewViewModel.swift */,
-				D40E71AB2E494C2A00068085 /* CalendarViewViewModel.swift */,
-				D40E71AF2E494C4000068085 /* LoginViewViewModel.swift */,
-				D40E71B32E494C6000068085 /* RegistrationViewViewModel.swift */,
-				D40E71B72E494E2B00068085 /* NewCalendarViewViewModel.swift */,
-			);
-			path = ViewModels;
-			sourceTree = "<group>";
-		};
-		D40E717D2E49110500068085 /* Models */ = {
-			isa = PBXGroup;
-			children = (
-				D40E71932E49147700068085 /* User.swift */,
-				D40E71972E49148600068085 /* Calendar.swift */,
-				D40E719B2E49149000068085 /* Event.swift */,
-				D40E719F2E49149A00068085 /* Invitation.swift */,
-			);
-			path = Models;
-			sourceTree = "<group>";
-		};
-		D40E717E2E49111800068085 /* Other */ = {
-			isa = PBXGroup;
-			children = (
-				D40E71712E4910DB00068085 /* GoogleService-Info.plist */,
-				D40E716F2E4910DB00068085 /* CalendarioApp.swift */,
-				D40E714F2E49104F00068085 /* Assets.xcassets */,
-			);
-			path = Other;
-			sourceTree = "<group>";
-		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -277,16 +126,18 @@
 			);
 			dependencies = (
 			);
+			fileSystemSynchronizedGroups = (
+				D40E71722E4910DB00068085 /* Calendario */,
+			);
 			name = Calendario;
 			packageProductDependencies = (
-				D40E71362E490C9A00068085 /* FirebaseAI */,
 				D40E71382E490C9A00068085 /* FirebaseAnalytics */,
 				D40E713A2E490C9A00068085 /* FirebaseAnalyticsCore */,
 				D40E713C2E490C9A00068085 /* FirebaseAnalyticsIdentitySupport */,
 				D40E713E2E490C9A00068085 /* FirebaseAppCheck */,
 				D40E71402E490D9000068085 /* FirebaseAuth */,
 				D40E71422E490D9000068085 /* FirebaseCore */,
-				D40E71442E490D9000068085 /* FirebaseDatabase */,
+				D40E71442E490D9000068085 /* FirebaseFirestore */,
 				D40E71462E490D9000068085 /* FirebaseStorage */,
 			);
 			productName = Calendario;
@@ -392,8 +243,6 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				D40E71572E49104F00068085 /* Assets.xcassets in Resources */,
-				D40E71782E4910DB00068085 /* GoogleService-Info.plist in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -401,8 +250,6 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				D40E715B2E49104F00068085 /* Assets.xcassets in Resources */,
-				D40E717B2E4910DB00068085 /* GoogleService-Info.plist in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -410,8 +257,6 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				D40E715F2E49104F00068085 /* Assets.xcassets in Resources */,
-				D40E71752E4910DB00068085 /* GoogleService-Info.plist in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -422,27 +267,6 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				D40E718E2E4912AD00068085 /* LoginView.swift in Sources */,
-				D40E71C02E495F8700068085 /* LoginHeaderView.swift in Sources */,
-				D4FEF6D72E4AC0D3005511A0 /* DuneView.swift in Sources */,
-				D40E71C42E49618500068085 /* StarFieldView.swift in Sources */,
-				D40E71992E49148600068085 /* Calendar.swift in Sources */,
-				D40E71B82E494E2B00068085 /* NewCalendarViewViewModel.swift in Sources */,
-				D40E71762E4910DB00068085 /* CalendarioApp.swift in Sources */,
-				D40E71882E49129A00068085 /* NewCalendarView.swift in Sources */,
-				D40E719D2E49149000068085 /* Event.swift in Sources */,
-				D40E71902E4912B700068085 /* RegistrationView.swift in Sources */,
-				D40E71AD2E494C2A00068085 /* CalendarViewViewModel.swift in Sources */,
-				D40E71942E49147700068085 /* User.swift in Sources */,
-				D40E71B12E494C4000068085 /* LoginViewViewModel.swift in Sources */,
-				D40E71812E49126800068085 /* ProfileView.swift in Sources */,
-				D4FEF6D22E4AC0B7005511A0 /* MoonView.swift in Sources */,
-				D40E71A02E49149A00068085 /* Invitation.swift in Sources */,
-				D40E71852E49128100068085 /* CalendarView.swift in Sources */,
-				D40E71A82E494A1A00068085 /* ProfileViewViewModel.swift in Sources */,
-				D40E71B62E494C6000068085 /* RegistrationViewViewModel.swift in Sources */,
-				D40E71772E4910DB00068085 /* MainView.swift in Sources */,
-				D40E71A62E49439500068085 /* MainViewViewModel.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -450,27 +274,6 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				D40E71862E49128100068085 /* CalendarView.swift in Sources */,
-				D40E71B42E494C6000068085 /* RegistrationViewViewModel.swift in Sources */,
-				D40E719E2E49149000068085 /* Event.swift in Sources */,
-				D40E718C2E4912AD00068085 /* LoginView.swift in Sources */,
-				D40E71C12E495F8700068085 /* LoginHeaderView.swift in Sources */,
-				D40E718A2E49129A00068085 /* NewCalendarView.swift in Sources */,
-				D40E71B22E494C4000068085 /* LoginViewViewModel.swift in Sources */,
-				D4FEF6D62E4AC0D3005511A0 /* DuneView.swift in Sources */,
-				D40E71822E49126800068085 /* ProfileView.swift in Sources */,
-				D40E71A52E49439500068085 /* MainViewViewModel.swift in Sources */,
-				D40E71AA2E494A1A00068085 /* ProfileViewViewModel.swift in Sources */,
-				D40E71952E49147700068085 /* User.swift in Sources */,
-				D40E71AE2E494C2A00068085 /* CalendarViewViewModel.swift in Sources */,
-				D40E71792E4910DB00068085 /* CalendarioApp.swift in Sources */,
-				D40E71A22E49149A00068085 /* Invitation.swift in Sources */,
-				D40E71B92E494E2B00068085 /* NewCalendarViewViewModel.swift in Sources */,
-				D40E717A2E4910DB00068085 /* MainView.swift in Sources */,
-				D40E71912E4912B700068085 /* RegistrationView.swift in Sources */,
-				D4FEF6D42E4AC0B7005511A0 /* MoonView.swift in Sources */,
-				D40E71982E49148600068085 /* Calendar.swift in Sources */,
-				D40E71C62E49618500068085 /* StarFieldView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -478,27 +281,6 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				D40E719A2E49148600068085 /* Calendar.swift in Sources */,
-				D40E71C22E495F8700068085 /* LoginHeaderView.swift in Sources */,
-				D40E71BA2E494E2B00068085 /* NewCalendarViewViewModel.swift in Sources */,
-				D40E71B52E494C6000068085 /* RegistrationViewViewModel.swift in Sources */,
-				D40E71A12E49149A00068085 /* Invitation.swift in Sources */,
-				D40E71732E4910DB00068085 /* CalendarioApp.swift in Sources */,
-				D40E71892E49129A00068085 /* NewCalendarView.swift in Sources */,
-				D40E719C2E49149000068085 /* Event.swift in Sources */,
-				D40E71922E4912B700068085 /* RegistrationView.swift in Sources */,
-				D4FEF6D82E4AC0D3005511A0 /* DuneView.swift in Sources */,
-				D40E71A42E49439500068085 /* MainViewViewModel.swift in Sources */,
-				D40E71AC2E494C2A00068085 /* CalendarViewViewModel.swift in Sources */,
-				D4FEF6D32E4AC0B7005511A0 /* MoonView.swift in Sources */,
-				D40E71842E49128000068085 /* CalendarView.swift in Sources */,
-				D40E71C52E49618500068085 /* StarFieldView.swift in Sources */,
-				D40E71B02E494C4000068085 /* LoginViewViewModel.swift in Sources */,
-				D40E71A92E494A1A00068085 /* ProfileViewViewModel.swift in Sources */,
-				D40E71802E49126800068085 /* ProfileView.swift in Sources */,
-				D40E71742E4910DB00068085 /* MainView.swift in Sources */,
-				D40E718D2E4912AD00068085 /* LoginView.swift in Sources */,
-				D40E71962E49147700068085 /* User.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -648,6 +430,7 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = Calendario;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Calendario uses Bluetooth to find teammates nearby so you can invite them to a calendar.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -678,6 +461,7 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = Calendario;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Calendario uses Bluetooth to find teammates nearby so you can invite them to a calendar.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -817,11 +601,6 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		D40E71362E490C9A00068085 /* FirebaseAI */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = D40E71352E490C9A00068085 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
-			productName = FirebaseAI;
-		};
 		D40E71382E490C9A00068085 /* FirebaseAnalytics */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = D40E71352E490C9A00068085 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
@@ -852,10 +631,10 @@
 			package = D40E71352E490C9A00068085 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
 			productName = FirebaseCore;
 		};
-		D40E71442E490D9000068085 /* FirebaseDatabase */ = {
+		D40E71442E490D9000068085 /* FirebaseFirestore */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = D40E71352E490C9A00068085 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
-			productName = FirebaseDatabase;
+			productName = FirebaseFirestore;
 		};
 		D40E71462E490D9000068085 /* FirebaseStorage */ = {
 			isa = XCSwiftPackageProductDependency;
