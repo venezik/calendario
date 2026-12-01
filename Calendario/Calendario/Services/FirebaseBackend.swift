@@ -87,6 +87,17 @@ final class FirestoreCalendarRepository: CalendarRepository {
         try Firestore.Encoder().encode(value)
     }
 
+    /// Signing out revokes access, so every open listener fails with
+    /// permission-denied at that moment. That's expected, not something to show.
+    private static func shouldReport(_ error: Error) -> Bool {
+        if let firestoreError = error as? FirestoreErrorCode,
+           firestoreError.code == .permissionDenied,
+           Auth.auth().currentUser == nil {
+            return false
+        }
+        return true
+    }
+
     // MARK: Users
 
     func fetchUser(id: String) async throws -> AppUser? {
@@ -106,7 +117,7 @@ final class FirestoreCalendarRepository: CalendarRepository {
             .whereField("memberIds", arrayContains: userId)
             .addSnapshotListener { snapshot, error in
                 if let error {
-                    onChange(.failure(error))
+                    if Self.shouldReport(error) { onChange(.failure(error)) }
                     return
                 }
                 let items = snapshot?.documents.compactMap { try? $0.data(as: SharedCalendar.self) } ?? []
@@ -151,7 +162,7 @@ final class FirestoreCalendarRepository: CalendarRepository {
             .order(by: "start")
             .addSnapshotListener { snapshot, error in
                 if let error {
-                    onChange(.failure(error))
+                    if Self.shouldReport(error) { onChange(.failure(error)) }
                     return
                 }
                 let items = snapshot?.documents.compactMap { try? $0.data(as: CalendarEvent.self) } ?? []
@@ -182,7 +193,7 @@ final class FirestoreCalendarRepository: CalendarRepository {
             .whereField("status", isEqualTo: Invitation.Status.pending.rawValue)
             .addSnapshotListener { snapshot, error in
                 if let error {
-                    onChange(.failure(error))
+                    if Self.shouldReport(error) { onChange(.failure(error)) }
                     return
                 }
                 let items = snapshot?.documents.compactMap { try? $0.data(as: Invitation.self) } ?? []
